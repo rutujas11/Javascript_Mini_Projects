@@ -1,0 +1,28 @@
+{
+  "meals": [
+    {
+      "idMeal": "53013",
+      "strMeal": "Big Mac",
+      "strCategory": "Beef",
+      "strArea": "American",
+      "strInstructions": "Mix minced beef, form patties, grill them, assemble with lettuce, cheese, and special sauce.",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/urzj1d1587670726.jpg",
+
+      "strIngredient1": "Minced Beef",
+      "strIngredient2": "Olive Oil",
+      "strIngredient3": "Sesame Buns",
+      "strIngredient4": "Onion",
+      "strIngredient5": "Lettuce",
+      "strIngredient6": "Cheese",
+      "strIngredient7": "Pickles",
+
+      "strMeasure1": "200g",
+      "strMeasure2": "1 tbsp",
+      "strMeasure3": "2",
+      "strMeasure4": "1",
+      "strMeasure5": "1 cup",
+      "strMeasure6": "2 slices",
+      "strMeasure7": "4 slices"
+    }
+  ]
+}
